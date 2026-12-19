@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Moda La Fortuna",
+    "segment": "Directo / streetwear y hoodies",
+    "price_observed": "$28–$35 para hoodies listados",
+    "notes": "Catálogo público muestra Zip Hoodie Distracted $28, Hoodie Y2K $32, Zip Hoodie Night y Black Rose $35. Retiro en Chimborazo 1305 y Huancavilca, Guayaquil.",
+    "source": "https://modalafortuna.myshopify.com/",
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "DAAN Urban Clothing",
+    "segment": "Indirecto / moda urbana",
+    "price_observed": null,
+    "notes": "Se presenta como tienda de moda urbana y publica sucursales en Quisquis 1600 y Carchi y Portete y la 29, Guayaquil. No se verificó precio específico de chompa en la página consultada.",
+    "source": "https://www.daanurbanclothing.com/index.html",
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Overhhit",
+    "segment": "Directo / oversize gráfico",
+    "price_observed": null,
+    "notes": "Marca local con prendas oversize, chaquetas, camisetas y gorras; estética anime, cómics y cultura japonesa. Reportaje publicado 18-12-2026; punto de venta asociado al norte de Guayaquil.",
+    "source": "https://www.rts.com.ec/noticia/overhhit-moda-urbana-inspirada-en-anime-comics-y-cultura-japonesa-con-diseno-100-ecuatoriano/",
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "Macht Bartels",
+    "segment": "Directo / ropa oversize",
+    "price_observed": "$29.99–$30 para camisetas oversize (no chompas)",
+    "notes": "Tienda digital que declara entregas personales en Guayaquil y envíos nacionales. Los precios hallados corresponden a camisetas, por lo que no deben compararse como precio de hoodie.",
+    "source": "https://macht-bartels.kyte.site/en",
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "GONÉ 593",
+    "segment": "Indirecto / streetwear oversize",
+    "price_observed": "Alrededor de $40 en camisetas mostradas",
+    "notes": "Comercializa camisetas oversize de marcas streetwear y gorras; Guayaquil y envíos nacionales. No es una comparación directa de chompas.",
+    "source": "https://www.gone593.com/",
+    "checked": "2026-12-19"
+  },
+  {
+    "name": "MATHEWshop",
+    "segment": "Indirecto / streetwear",
+    "price_observed": null,
+    "notes": "Tienda urbana en Malecón 1805 entre Sucre y Colón, Guayaquil, con oferta online y categorías asociadas a cultura urbana. Sin precio específico de hoodie verificado.",
+    "source": "https://www.mathewshop.com/",
+    "checked": "2026-12-19"
+  }
+]

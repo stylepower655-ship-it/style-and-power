@@ -1,0 +1,25 @@
+STYLE AND POWER MARKET INTELLIGENCE - v1.2.0
+
+NUEVO
+- Inventory Manager: stock inicial, entradas, salidas, ajustes, historial y alerta de stock bajo.
+- Sales Intelligence: registro de ventas y descuento transaccional de inventario.
+- Customers CRM: alta y consulta de clientes.
+- AI Design Studio: generación de conceptos visuales mediante OpenAI Images API.
+- Business Reports: resumen comercial, valoración de inventario, exportación CSV compatible con Excel e impresión/guardado en PDF desde el navegador.
+- Campaign Manager: registro de campañas, canales, objetivos, presupuestos y fechas.
+- Trend Radar: guardado de tendencias manuales con fuente y estado de validación en SQLite.
+- Dashboard con indicadores calculados desde la base de datos.
+- Asesor IA con contexto de productos, costos, existencias, ventas, clientes y competidores.
+
+MEJORAS
+- Productos guardan SKU, costo, color, talla y stock.
+- Competidores y productos propios se conectan con el backend.
+- El registro e inicio de sesión recargan el dashboard tras autenticar.
+- Se bloqueó el acceso HTTP a la carpeta local de datos SQLite.
+- Se impide borrar productos con ventas o movimientos asociados.
+
+LIMITACIONES
+- Redes sociales no conectadas; requieren credenciales y OAuth oficiales.
+- No hay monitoreo social ni tendencias automáticas.
+- Generación de imágenes requiere acceso habilitado a Images API y puede generar cargos.
+- Instalador Windows y pruebas end-to-end quedan pendientes de ejecución en un equipo Windows.

@@ -1,0 +1,17 @@
+STYLE AND POWER v1.3.0
+
+NUEVO
+- Centro de Inteligencia Autónoma con calendario persistente en servidor.
+- Tareas programadas: investigación diaria, competencia cada 3 días, estrategias semanales, diseños semanales e informe mensual.
+- Investigación con herramienta de búsqueda web pública cuando esté disponible en el proyecto OpenAI.
+- Historial persistente de investigaciones y registro de errores de ejecución.
+- Propuestas de estrategias y diseños con flujo de aprobación/rechazo.
+- Registro de resultados (funcionó / falló / en curso) y contexto de aprendizaje para futuras ejecuciones.
+- Controles para pausar, reactivar y ejecutar tareas manualmente.
+
+SEGURIDAD Y LIMITACIONES
+- Las tareas funcionan mientras el servidor permanezca activo; cerrar el navegador no las detiene.
+- Requiere OPENAI_API_KEY en el servidor; las ejecuciones pueden consumir créditos.
+- No se conectan automáticamente redes sociales privadas ni se realizan publicaciones, pagos o compras.
+- Las propuestas aprobadas no ejecutan acciones externas.
+- Los conceptos automáticos de diseño son textuales; la generación de imágenes permanece en AI Design Studio.

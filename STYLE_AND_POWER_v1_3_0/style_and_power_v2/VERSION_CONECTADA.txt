@@ -1,0 +1,1 @@
+STYLE AND POWER v1.3.0 — frontend HTML corregido conectado al backend Node/Express y SQLite del paquete.
